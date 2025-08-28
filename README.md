@@ -7,6 +7,7 @@ YouTube Channel: [Ai_Ml_Engineer936](https://www.youtube.com/@Ai_Ml_Engineer936)
 List of Unsloth Notebooks: [Unsloth Docs](https://docs.unsloth.ai/get-started/unsloth-notebooks)
 
 <img src="assests/OIP.webp" width="400"/>  
+<img src="assests\OIP (1).webp" width="400"/>  
 
 ---
 
